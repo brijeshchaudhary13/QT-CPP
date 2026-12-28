@@ -854,15 +854,15 @@ Wind Turbine Dashboard | Qt Graphs | Qt 6.11.0
 Qt Quick
 
 Modern declarative and animated UI development
-
-Feature | Qt Widgets | Qt Quick
-UI development | C++ primarily | QML and JavaScript
-UI approach | Imperative | Declarative
-Design | Traditional desktop UI | Modern, dynamic UI
-Animation | Supported, but less convenient | Built-in animation support
-Customization | Custom painting and styling | Flexible visual customization
-Performance | Good for traditional interfaces | Good for graphics-intensive interfaces
-Common usage | Desktop applications | Automotive HMI, touchscreens, embedded UI
+| Feature | Qt Widgets | Qt Quick |
+|---|---|---|
+| UI development | C++ primarily | QML and JavaScript |
+| UI approach | Imperative | Declarative |
+| Design | Traditional desktop UI | Modern, dynamic UI |
+| Animation | Supported, but less convenient | Built-in animation support |
+| Customization | Custom painting and styling | Flexible visual customization |
+| Performance | Good for traditional interfaces | Good for graphics-intensive interfaces |
+| Common usage | Desktop applications | Automotive HMI, touchscreens, embedded UI |
 
 Example:
 
@@ -1040,12 +1040,13 @@ Qt provides different connection types for signal-slot communication.
 
 The two important types are Direct Connection and Queued Connection.
 
-Feature | Direct Connection | Queued Connection
-Execution | Immediately | Later through event loop
-Execution thread | Thread emitting the signal | Receiver's thread
-Blocking | Signal emission waits for slot execution | Signal emission doesn't wait for slot execution
-Event loop | Not required for invocation | Required in receiver's thread
-Usage | Immediate communication | Cross-thread communication
+| Feature | Direct Connection | Queued Connection |
+|---|---|---|
+| Execution | Immediately | Later through event loop |
+| Execution thread | Thread emitting the signal | Receiver's thread |
+| Blocking | Signal emission waits for slot execution | Signal emission doesn't wait for slot execution |
+| Event loop | Not required for invocation | Required in receiver's thread |
+| Usage | Immediate communication | Cross-thread communication |
 
 Direct Connection:
 
@@ -1281,14 +1282,15 @@ Project.pro
 
 Both qmake and CMake are build system tools used to configure and generate build files.
 
-Feature | qmake | CMake
-Origin | Qt | Independent, general-purpose tool
-Configuration file | .pro | CMakeLists.txt
-Qt integration | Designed specifically for Qt | Supports Qt and many other frameworks
-Flexibility | More Qt-focused | Highly flexible
-Industry usage | Legacy and existing Qt projects | Widely used in modern C++ projects
-Build generation | Generates Makefiles and other supported build files | Generates build systems such as Ninja and Makefiles
-Modern Qt support | Supported in older Qt workflows | Recommended for new Qt projects
+| Feature | qmake | CMake |
+|---|---|---|
+| Origin | Qt | Independent, general-purpose tool |
+| Configuration file | `.pro` | `CMakeLists.txt` |
+| Qt integration | Designed specifically for Qt | Supports Qt and many other frameworks |
+| Flexibility | More Qt-focused | Highly flexible |
+| Industry usage | Legacy and existing Qt projects | Widely used in modern C++ projects |
+| Build generation | Generates Makefiles and other supported build files | Generates build systems such as Ninja and Makefiles |
+| Modern Qt support | Supported in older Qt workflows | Recommended for new Qt projects |
 
 qmake example:
 
