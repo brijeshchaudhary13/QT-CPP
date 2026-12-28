@@ -27,7 +27,7 @@ C++ / Qt / embedded systems- C++ and OOP.
 - Data structures and project-based questions.
 
 Source: TASL C++/Qt job description (https://careerfit.ai/find-jobs/tata-advanced-systems-c-qt-bangalore-tata-advanced-systems-tasl-203927?utm_source=chatgpt.com).
-
+---
 2. Qt interview questions
 
 These are important questions to prepare for both companies.
@@ -72,10 +72,12 @@ These are important questions to prepare for both companies.
 38. How do you handle exceptions and errors in Qt?
 39. How do you communicate between two different classes?
 40. How do you create a custom Qt widget?
-
+---
 3. QML interview questions
 
-High-priority preparation1. What is QML?
+High-priority preparation
+
+1. What is QML?
 2. What is Qt Quick?
 3. What is the difference between QML and JavaScript?
 4. What is the difference between QML and Qt Widgets?
@@ -136,6 +138,7 @@ High-priority preparation1. What is QML?
 59. What is the difference between enabled and visible?
 60. How do you improve QML application performance?
 
+---
 4. C++ questions for Qt/QML developers
 
 These are particularly important because both companies advertise C++ and Qt-related development roles.
@@ -191,6 +194,7 @@ These are particularly important because both companies advertise C++ and Qt-rel
 49. What is a race condition?
 50. What is a deadlock?
 
+---
 5. Embedded systems and communication protocols
 
 Especially important for Tata Advanced Systems1. What is an embedded system?
@@ -224,6 +228,7 @@ Especially important for Tata Advanced Systems1. What is an embedded system?
 29. What is a checksum?
 30. How do you debug communication failures?
 
+---
 6. C++ and Qt multithreading
 
 1. What is multithreading?
@@ -246,6 +251,8 @@ Especially important for Tata Advanced Systems1. What is an embedded system?
 18. What is QThreadPool?
 19. What is QRunnable?
 20. How would you perform background data processing without freezing the QML UI?
+
+---
 
 7. Scenario-based Qt/QML questions
 
@@ -271,6 +278,8 @@ These questions are important for developers with approximately 2–7 years of e
 18. How do you handle application crashes?
 19. How do you implement a logging mechanism?
 20. How do you design a Qt application with separate UI, business logic and hardware communication layers?
+
+---
 
 8. Coding questions frequently relevant to Qt/C++ interviews
 
@@ -303,6 +312,8 @@ No. | Coding question
 24 | Create a thread using QThread
 25 | Create a Qt signal-slot example
 
+---
+
 9. Project-based questions
 
 Expect interviewers to investigate your actual work rather than only ask definitions.
@@ -327,6 +338,8 @@ Expect interviewers to investigate your actual work rather than only ask definit
 18. Explain your contribution to the project.
 19. What would you improve if you redesigned the project?
 20. Explain one challenging technical problem you solved independently.
+
+---
 
 10. What actual candidate reports reveal
 
